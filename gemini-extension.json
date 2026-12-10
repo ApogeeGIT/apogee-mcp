@@ -1,7 +1,7 @@
 {
   "name": "apogee",
   "version": "1.2.0",
-  "description": "Bulk-launch and manage Meta, TikTok and Snapchat ads across many accounts; read Pinterest results.",
+  "description": "The agentic ad system: AI agents bulk-launch and run Meta, TikTok and Snapchat ads, read Pinterest.",
   "mcpServers": {
     "apogee": {
       "httpUrl": "https://app.apogee.ad/mcp"
