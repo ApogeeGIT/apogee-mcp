@@ -2,7 +2,7 @@
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=apogee&config=eyJ1cmwiOiJodHRwczovL2FwcC5hcG9nZWUuYWQvbWNwIn0%3D)
 
-[Apogee](https://www.apogee.ad) is a bulk ad launcher for agencies and performance teams. This repository documents Apogee's **remote MCP server**, which lets AI agents (Claude, ChatGPT, Cursor, VS Code, Gemini CLI, Grok, Cline…) launch, manage and analyze ads across many **Meta (Facebook/Instagram), TikTok and Snapchat** ad accounts.
+[Apogee](https://www.apogee.ad) is a bulk ad launcher for brands, agencies and media buyers. This repository documents Apogee's **remote MCP server**, which lets AI agents (Claude, ChatGPT, Cursor, VS Code, Gemini CLI, Grok, Cline…) launch, manage and analyze ads across many **Meta (Facebook/Instagram), TikTok and Snapchat** ad accounts, and read **Pinterest** ad results.
 
 > Remote server, nothing to install. Endpoint: `https://app.apogee.ad/mcp` · Transport: Streamable HTTP · Auth: OAuth 2.1 (PKCE) or API key
 
@@ -10,10 +10,10 @@
 - **Bulk launch:** creatives from Google Drive or uploads → campaigns, ad sets and ads in one plan
 - **Multi-account / multi-platform:** every connected ad account across Meta, TikTok and Snapchat; copy ads from one Meta ad account to another, or relaunch Meta winners on TikTok and Snapchat
 - **Manage:** duplicate, pause or resume, change budgets, launch from existing posts (incl. TikTok Spark Ads), search targeting and audiences
-- **Analyze:** insights by date range, rankings by metric, creative fatigue
+- **Analyze:** insights by date range, rankings by metric, creative fatigue, on Meta, TikTok, Snapchat and Pinterest
 - **Safe:** scopes `read` / `launch` / `actions`; every launch or change is prepared first and runs only after your explicit yes (each plan runs once); ads created paused by default; budget caps
 
-80 tools in total. Full reference: https://www.apogee.ad/developers/mcp/ · LLM-friendly docs: https://www.apogee.ad/developers/llms.txt
+89 tools in total. Full reference: https://www.apogee.ad/developers/mcp/ · LLM-friendly docs: https://www.apogee.ad/developers/llms.txt
 
 ## Connect
 
