@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ad.apogee/apogee",
   "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
-  "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
-  "version": "1.1.0",
+  "description": "Bulk-launch and manage Meta, TikTok and Snapchat ads across many accounts; read Pinterest results.",
+  "version": "1.2.0",
   "websiteUrl": "https://www.apogee.ad/developers/mcp/",
   "repository": {
     "url": "https://github.com/ApogeeGIT/apogee-mcp",
@@ -33,7 +33,8 @@
         "platforms": [
           "Meta",
           "TikTok",
-          "Snapchat"
+          "Snapchat",
+          "Pinterest (performance reads)"
         ]
       }
     }
