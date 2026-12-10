@@ -2,7 +2,7 @@
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=apogee&config=eyJ1cmwiOiJodHRwczovL2FwcC5hcG9nZWUuYWQvbWNwIn0%3D)
 
-[Apogee](https://www.apogee.ad) is the **agentic ad system** for brands, agencies and media buyers. Plug your AI agent (Claude, ChatGPT, Cursor, VS Code, Gemini CLI, Grok, Cline…) into Apogee's **remote MCP server** and it launches and runs your ads for you, hundreds at a time, across every client: **Meta (Facebook/Instagram), TikTok and Snapchat** ads launched and managed, **Pinterest** results read. Nothing goes live before your yes. Google Ads and YouTube Shorts are launched from the Apogee app; X and AppLovin are on the way.
+[Apogee](https://www.apogee.ad) is **the agentic ad system**. Plug Claude, ChatGPT, Gemini, Grok, Cursor or any MCP client into your ad accounts and your AI agents launch, run and scale your ads for you: hundreds of ads live in minutes, every brand and client in one conversation, winners duplicated and moved across platforms, losers cut, budgets moved, and nothing goes live before your yes. Agents run **Meta (Facebook/Instagram), TikTok and Snapchat** and read **Pinterest**; the Apogee app also bulk-launches on **Pinterest, Google Ads and YouTube Shorts**, with **X and AppLovin** next. Stop babysitting Ads Manager.
 
 > Remote server, nothing to install. Endpoint: `https://app.apogee.ad/mcp` · Transport: Streamable HTTP · Auth: OAuth 2.1 (PKCE) or API key
 
