@@ -1,8 +1,8 @@
-# Apogee MCP Server: bulk ads for Meta, TikTok & Snapchat
+# Apogee MCP Server: the agentic ad system for Meta, TikTok, Snapchat & Pinterest
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=apogee&config=eyJ1cmwiOiJodHRwczovL2FwcC5hcG9nZWUuYWQvbWNwIn0%3D)
 
-[Apogee](https://www.apogee.ad) is a bulk ad launcher for brands, agencies and media buyers. This repository documents Apogee's **remote MCP server**, which lets AI agents (Claude, ChatGPT, Cursor, VS Code, Gemini CLI, Grok, Cline…) launch, manage and analyze ads across many **Meta (Facebook/Instagram), TikTok and Snapchat** ad accounts, and read **Pinterest** ad results.
+[Apogee](https://www.apogee.ad) is the **agentic ad system** for brands, agencies and media buyers. Plug your AI agent (Claude, ChatGPT, Cursor, VS Code, Gemini CLI, Grok, Cline…) into Apogee's **remote MCP server** and it launches and runs your ads for you, hundreds at a time, across every client: **Meta (Facebook/Instagram), TikTok and Snapchat** ads launched and managed, **Pinterest** results read. Nothing goes live before your yes. Google Ads and YouTube Shorts are launched from the Apogee app; X and AppLovin are on the way.
 
 > Remote server, nothing to install. Endpoint: `https://app.apogee.ad/mcp` · Transport: Streamable HTTP · Auth: OAuth 2.1 (PKCE) or API key
 
